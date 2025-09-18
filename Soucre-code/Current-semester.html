@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Attendance System - Current Semester</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f1f1f1;
+      margin: 0;
+    }
+
+    .header {
+      background-color: #d3a6a6;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header h2 {
+      margin: 0;
+      font-size: 20px;
+    }
+
+    .filters {
+      background-color: #e2bdbd;
+      padding: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .filters select {
+      padding: 10px 20px;
+      border-radius: 15px;
+      border: 1px solid #999;
+      background-color: white;
+    }
+
+    .filters .dates {
+      margin-left: auto;
+      display: flex;
+      flex-direction: column;
+      font-size: 14px;
+    }
+
+    .subject-info {
+      margin: 15px 20px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0 20px;
+      background-color: white;
+    }
+
+    th,
+    td {
+      border: 1px solid #ccc;
+      text-align: center;
+      padding: 5px;
+      font-size: 13px;
+    }
+
+    th {
+      background-color: #f3f3f3;
+    }
+
+    .button-container {
+      text-align: right;
+      padding: 15px 20px;
+      background-color: #e2bdbd;
+    }
+
+    .button-container button {
+      padding: 8px 16px;
+      margin-left: 10px;
+      border-radius: 12px;
+      border: 1px solid #444;
+      cursor: pointer;
+      font-weight: bold;
+      background-color: #fff;
+    }
+
+    .button-container button:hover {
+      background-color: #ddd;
+    }
+
+    @media (max-width: 768px) {
+      .filters {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .filters .dates {
+        margin-left: 0;
+      }
+
+      table {
+        font-size: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="header">
+    <h2>View Attendance &gt; Current Semester</h2>
+  </div>
+
+  <div class="filters">
+    <select>
+      <option disabled>Select Faculty</option>
+      <option>BE Computer</option>
+      <option>BE Computer</option>
+      <option>BE Computer</option>
+    </select>
+    <select>
+      <option>Eigth Semester</option>
+    </select>
+    <select>
+      <option>DSAP</option>
+    </select>
+    <select>
+      <option>Monthly</option>
+    </select>
+
+    <div class="dates">
+      <div><strong>Start Date :</strong></div>
+      <div><strong>End Date :</strong></div>
+    </div>
+  </div>
+
+  <div class="subject-info">
+    Subject : Digital Signal Analysis and Processing<br>
+    Course Code : ELE 111
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>SN</th>
+        <th>Name</th>
+        <th>Roll Number</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>11</th>
+        <th>12</th>
+        <th>13</th>
+        <th>14</th>
+        <th>15</th>
+        <th>16</th>
+        <th>17</th>
+        <th>18</th>
+        <th>19</th>
+        <th>20</th>
+        <th>21</th>
+        <th>22</th>
+        <th>23</th>
+        <th>24</th>
+        <th>25</th>
+        <th>26</th>
+        <th>27</th>
+        <th>28</th>
+        <th>29</th>
+        <th>30</th>
+        <th>Total Lectures Attended</th>
+        <th>Total Lectures Delivered</th>
+        <th>out of 100%</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Sample Empty Rows -->
+
+      <tr>
+
+        <td>1</td>
+        <td>Yuvraj</td>
+        <td>21070040</td>
+        <td>A</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>A</td>
+        <td>A</td>
+        <td>P</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>A</td>
+        <td>P</td>
+        <td>A</td>
+        <td>A</td>
+        <td>P</td>
+        <td></td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+      <td>2</td>
+      <td>Surya saud</td>
+      <td>21070029</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+
+       <tr>
+      <td>3</td>
+      <td>Pushpa raj</td>
+      <td>21070029</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      
+      <tr>
+      <td>4</td>
+      <td>Umesh joshi</td>
+      <td>21070039</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td></td>
+      <td></td>
+      <td></td>
+      </tr>
+      
+      <tr>
+
+      <td>5</td>
+      <td>Renu Joshi</td>
+      <td>21070027</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>A</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td></td>
+      <td></td>
+      </tr >
+      
+      <tr>
+      <td>6</td>
+      <td>Rekha</td>
+      <td>2107002</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td>P</td>
+      <td></td>
+      <td></td>
+      </tr>
+
+      <tr>
+        <td>7</td>
+        <td>Dip</td>
+        <td>2107007</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td>P</td>
+        <td></td>
+        <td></td>
+        </tr>
+
+        <tr>
+          <td>8</td>
+          <td>Surya</td>
+          <td>21070028</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td>P</td>
+          <td></td>
+          <td></td>
+          </tr>
+
+     </tbody>
+  </table>
+
+  <div class="button-container">
+    <button onclick="editMode()">Edit</button>
+    <button onclick="exportTable()">Export</button>
+    <button onclick="window.print()">Print</button>
+  </div>
+
+  <script>
+    function editMode() {
+      alert('Edit mode activated!');
+    }
+
+    function exportTable() {
+      alert('Export function not implemented yet.');
+    }
+  </script>
+
+</body>
+
+</html>

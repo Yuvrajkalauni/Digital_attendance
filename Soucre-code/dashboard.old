@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f1f1f1;
+        }
+
+        .container {
+            background-color: #e2bdbd;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        .breadcrumb {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .actions {
+            display: flex;
+            gap: 20px;
+            margin: 30px 0;
+            flex-wrap: wrap;
+        }
+
+        .action-box {
+            background-color: #fff;
+            border-radius: 15px;
+            width: 180px;
+            height: 160px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .action-box:hover {
+            transform: scale(1.05);
+        }
+
+        .action-icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .action-label {
+            font-weight: bold;
+            font-size: 16px;
+        }
+
+        .section-title {
+            background-color: #d0d0d0;
+            padding: 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 10px;
+            border-collapse: collapse;
+            background-color: white;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        th,
+        td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ccc;
+        }
+
+        th {
+            background-color: #f7f7f7;
+        }
+
+        @media (max-width: 768px) {
+            .actions {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .action-box {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Dashboard</h1>
+        <div class="breadcrumb">&gt; Home / Dashboard</div>
+
+        <div class="actions">
+            <div class="action-box" onclick="alert('Take Attendance clicked')">
+                <div class="action-icon"><img src="resources\images\take.svg" alt="ATTENDANCE"></div>
+                <div class="action-label">Take Attendance</div>
+            </div>
+            <div class="action-box" onclick="alert('View Attendance clicked')">
+                <div class="action-icon"><img src="resources\images\view.svg" alt="VIEW"
+                        height=60*60></div>
+                <div class="action-label">View Attendance</div>
+            </div>
+            <div class="action-box" onclick="alert('My Classes clicked')">
+                <div class="action-icon"><img src="resources\images\class.svg" alt="Class"
+                        height=60*60></div>
+                <div class="action-label">My Classes</div>
+            </div>
+            <div class="action-box" onclick="alert('Add Class clicked')">
+                <div class="action-icon"><img src="resources\images\add.svg" alt=""></div>
+                <div class="action-label">Add Class</div>
+            </div>
+        </div>
+
+        <div class="section-title">Classes this Semester</div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Subject code</th>
+                    <th>Subject name</th>
+                    <th>Number of classes</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>CMP 330</td>
+                    <td>Operating System</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>CMP 326</td>
+                    <td>Theory of computation</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td>CMP 241</td>
+                    <td>Computer Graphics</td>
+                    <td>11</td>
+                </tr>
+                <tr>
+                    <td>CMP 332</td>
+                    <td>Computer Architecture</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>MTH 220</td>
+                    <td>Probability and Statistics</td>
+                    <td>5</td>
+                </tr>
+                <tr>
+                    <td>MTH 230</td>
+                    <td>Numerical Method</td>
+                    <td>13</td>
+                </tr>
+                <tr>
+                    <td>CMP 481</td>
+                    <td>Information System</td>
+                    <td>6</td>
+                </tr>
+                <tr>
+                    <td>EL3</td>
+                    <td>Elective III</td>
+                    <td>9</td>
+                </tr>
+                <tr>
+                    <td>CMP 490</td>
+                    <td>Project III</td>
+                    <td>7</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+
+</html>

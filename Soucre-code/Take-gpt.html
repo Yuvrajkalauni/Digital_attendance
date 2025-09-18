@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Attendance System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      display: flex;
+      height: 100vh;
+      background-color: #f5f5f5;
+    }
+    .sidebar {
+      width: 260px;
+      background-color: #d4a2a2;
+      display: flex;
+      flex-direction: column;
+      padding: 20px 0;
+    }
+    .sidebar button {
+      background: none;
+      border: none;
+      text-align: left;
+      padding: 12px 20px;
+      width: 100%;
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .sidebar button:hover {
+      background-color: #b38888;
+    }
+    .main {
+      flex: 1;
+      background-color: #e7b3b3;
+      padding: 20px;
+    }
+    .header {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    select, input[type="date"] {
+      padding: 8px;
+      font-size: 14px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: white;
+    }
+    th, td {
+      padding: 10px;
+      text-align: left;
+      border: 1px solid #ccc;
+    }
+    .present {
+      color: green;
+    }
+    .absent {
+      color: red;
+      background-color: #f8d7da;
+    }
+    .leave {
+      color: orange;
+    }
+    .actions a {
+      color: blue;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    .bottom-buttons {
+      margin-top: 10px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .bottom-buttons button {
+      padding: 5px 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <a href="dashboard.html"><button>Dashboard</button></a>
+    
+    <button>My Classes</button>
+    <button>Take Attendance</button>
+    <button>View Attendance</button>
+    <button>Current Semester</button>
+    <button>Previous Semester</button>
+    <button>Settings</button>
+  </div>
+  <div class="main">
+    <div class="header">
+      <select>
+        <option>BE Computer</option>
+      </select>
+      <select>
+        <option>Eigth Semester</option>
+      </select>
+      <select>
+        <option>DSAP</option>
+      </select>
+      <input type="date" value="2025-08-17" />
+    </div>
+
+    <p><strong>Subject:</strong> Digital Signal Analysis and Processing<br><strong>Course Code:</strong> ELE 111</p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Student Name</th>
+          <th>Roll Number</th>
+          <th>Attendance</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="attendance-body">
+        <!-- JavaScript will populate this -->
+      </tbody>
+    </table>
+
+    <div class="bottom-buttons">
+      <button onclick="editTable()">Edit</button>
+      <button onclick="verifyTable()">Verify</button>
+    </div>
+  </div>
+
+  <script>
+    const data = [
+      { name: 'Veda kumar', roll: '001', status: 'Present' },
+      { name: 'Ishani kumari', roll: '002', status: 'Present' },
+      { name: 'Lalita bhatta', roll: '003', status: 'Present' },
+      { name: 'Alok joshi', roll: '004', status: 'Absent' },
+      { name: 'Som Rana', roll: '005', status: 'Present' },
+      { name: 'Lalita Bhandari', roll: '006', status: 'Present' },
+      { name: 'kabiraj kalauni', roll: '007', status: 'Absent' },
+      { name: 'Surya saud', roll: '008', status: 'Present' },
+      { name: 'Umesh Joshi', roll: '009', status: 'Leave' },
+      { name: 'Yuvraj kalauni', roll: '010', status: 'Present' },
+      { name: 'Lia chris', roll: '011', status: 'Present' },
+      { name: 'Dinesh Bhatt', roll: '012', status: 'Absent' },
+      { name: 'Ram Bhatta', roll: '013', status: 'Present' },
+      { name: 'Ravi Khadak', roll: '014', status: 'Present' },
+      { name: 'Renu Joshi', roll: '015', status: 'Present' },
+      { name: 'Dip hamal', roll: '016', status: 'Present' },
+      { name: 'Manoj bhatt', roll: '017', status: 'Present' },
+      { name: 'Pushkar Khadak', roll: '018', status: 'Present' },
+    ];
+
+    const tbody = document.getElementById('attendance-body');
+    data.forEach((student) => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>${student.name}</td>
+        <td>${student.roll}</td>
+        <td class="${student.status.toLowerCase()}">${student.status}</td>
+        <td class="actions"><a href="#">Reject</a></td>
+      `;
+      tbody.appendChild(tr);
+    });
+
+    function editTable() {
+      alert('Edit function triggered');
+    }
+
+    function verifyTable() {
+      alert('Attendance verified');
+    }
+  </script>
+</body>
+</html>

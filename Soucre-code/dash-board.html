@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Attendance System - Current Semester</title>
+    <style>
+        .container {
+            display: flex;
+        }
+
+        .sidebar {
+            height: 100vh;
+            /* Make sidebar full height */
+            position: fixed;
+            /* Keep it fixed on the side */
+            top: 0;
+            left: 0;
+        }
+
+        main {
+            margin-left: 260px;
+            /* Push main content to the right of the sidebar */
+            flex: 1;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f1f1;
+            margin: 0;
+        }
+
+        .sidebar {
+            width: 260px;
+            background-color: #d4a2a2;
+            display: flex;
+            flex-direction: column;
+            padding: 20px 0;
+        }
+
+        .sidebar button {
+            background: none;
+            border: none;
+            text-align: left;
+            padding: 12px 20px;
+            width: 100%;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .sidebar button:hover {
+            background-color: #b38888;
+        }
+
+        .header {
+            background-color: #d3a6a6;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .header h2 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        .filters {
+            background-color: #e2bdbd;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+
+        }
+
+        .filters select {
+            padding: 10px 20px;
+            border-radius: 15px;
+            border: 1px solid #999;
+            background-color: white;
+        }
+
+        .filters .dates {
+            margin-left: auto;
+            display: flex;
+            flex-direction: column;
+            font-size: 14px;
+        }
+
+        .subject-info {
+            margin: 15px 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 0 20px;
+            background-color: white;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            text-align: center;
+            padding: 5px;
+            font-size: 13px;
+        }
+
+        th {
+            background-color: #f3f3f3;
+        }
+
+        .button-container {
+            text-align: right;
+            padding: 15px 20px;
+            background-color: #e2bdbd;
+        }
+
+        .button-container button {
+            padding: 8px 16px;
+            margin-left: 10px;
+            border-radius: 12px;
+            border: 1px solid #444;
+            cursor: pointer;
+            font-weight: bold;
+            background-color: #fff;
+        }
+
+        .button-container button:hover {
+            background-color: #ddd;
+        }
+
+        @media (max-width: 768px) {
+            .filters {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .filters .dates {
+                margin-left: 0;
+            }
+
+            table {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <a href="dashboard.html"><button>Dashboard</button></a>
+            <button>My Classes</button>
+            <button>Take Attendance</button>
+            <button>View Attendance</button>
+            <button>Current Semester</button>
+            <button>Previous Semester</button>
+            <button>Settings</button>
+        </div>
+        <main>
+            <div class="header">
+              <h2>View Attendance &gt; Current Semester</h2>
+            </div>
+    </main>
+       
+</body>
+
+</html>
